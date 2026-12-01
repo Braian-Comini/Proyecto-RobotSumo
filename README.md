@@ -68,13 +68,14 @@ Proyecto desarrollado para la materia **Proyecto Informático** — **Escuela T�
 
 ```text
 Proyecto-RobotSumo/
-├── docs/
-|   ├── Consigna.md                # Consigna del proyecto
-|   ├── sketch_oct1a.ino           # Firmware principal autónomo (versión base estable)
-|   └── robot_test.ino             # Sketch de diagnóstico y calibración de sensores en mesa
 ├── diseño robot/
-|   ├── imágenes                   # Imágenes del diseño 3D         
-└── README.md                      # Documentación general del proyecto
+|   └── imágenes                                        # Imágenes del diseño 3D  
+├── docs/
+|   ├── Consigna.md                                     # Consigna del proyecto
+|   ├── sketch_oct1a.ino                                # Firmware principal autónomo (versión base estable)
+|   ├── sketch_oct1a_version_extendida.ino              # Firmware con funciones extras del robot
+|   └── robot_test.ino                                  # Sketch de diagnóstico y calibración de sensores en mesa
+└── README.md                                           # Documentación general del proyecto
 ```
 
 ---
